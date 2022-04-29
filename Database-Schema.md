@@ -7,3 +7,18 @@
 | hashedPassword | string       | not null  |
 | createdAt	| timestamp     | not null  |
 | updatedAt	| timestamp     | not null  |
+
+# Landmarks
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| userId        | integer       | not null  |
+| name          | string        | not null  |  
+| imageUrl      | string        | not null  |
+| description   | text          | nullable |
+| lat           | decimal       | nullable |
+| lng           | decimal       | nullable |
+| createdAt	| timestamp     | not null  |
+| updatedAt	| timestamp     | not null  |
+
+* `userId` references `Users` table
