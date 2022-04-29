@@ -7,3 +7,7 @@ This application is based off of [Flickr](https://www.flickr.com/).
 ## [MVP Feature List](https://github.com/jrbauti-09/markr/wiki/MVPs)
 
 List of features needed for the minimum viable product (MVP)
+
+## [Database Schema](https://github.com/jrbauti-09/markr/wiki/Database-Schema)
+
+Schema of the PostgreSQL database
