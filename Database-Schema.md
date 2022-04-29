@@ -22,3 +22,16 @@
 | updatedAt	| timestamp     | not null  |
 
 * `userId` references `Users` table
+
+# Reviews
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| userId        | integer       | not null  | 
+| landMarkId    | integer       | not null  |
+| review        | text          | not null  |
+| createdAt	| timestamp     | not null  |
+| updatedAt	| timestamp     | not null  |
+
+* `userId` references `Users` table
+* `landMarkId` references `Landmarks` table
