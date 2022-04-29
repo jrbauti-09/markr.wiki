@@ -35,3 +35,16 @@
 
 * `userId` references `Users` table
 * `landMarkId` references `Landmarks` table
+
+# Profiles
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| userId        | integer       | not null  |
+| fullName      | string        |           |
+| profilePic    | string        | defaultValue = 'anon-image' |
+| description   | text          |           |
+| createdAt	| timestamp     | not null  |
+| updatedAt	| timestamp     | not null  |
+
+* `userId` references `Users` table
