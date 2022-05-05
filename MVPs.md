@@ -32,3 +32,6 @@
 * User can navigate around google maps either via satellite imagery.
 * Based on landmark's lat/lng coordinates, app can query through Google Maps API.
 
+## 6. AWS upload
+* User can upload an image for their landmark sending it to aws database.
+
